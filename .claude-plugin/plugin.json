@@ -12,6 +12,8 @@
   "homepage": "https://kolroster.com/connect/",
   "repository": "https://github.com/BigBalli/kolroster-mcp",
   "privacyPolicyUrl": "https://kolroster.com/privacy/",
+  "termsOfServiceUrl": "https://kolroster.com/terms/",
+  "documentationUrl": "https://kolroster.com/connect/",
   "supportUrl": "https://kolroster.com/connect/",
   "license": "MIT",
   "keywords": [
