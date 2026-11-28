@@ -1,0 +1,27 @@
+{
+  "name": "kolroster",
+  "displayName": "KOL Roster",
+  "icon": "./assets/icon-512.png",
+  "version": "1.0.0",
+  "description": "Diabetes and cardiometabolic key opinion leaders in Claude: rank researchers, clinicians and trial investigators by topic and region, and open profiles with papers, trial roles and US Open Payments, through the KOL Roster MCP server, plus a skill that knows how to read the rankings.",
+  "author": {
+    "name": "BigBalli",
+    "email": "g@bigballi.com",
+    "url": "https://bigballi.com"
+  },
+  "homepage": "https://kolroster.com/connect/",
+  "repository": "https://github.com/BigBalli/kolroster-mcp",
+  "privacyPolicyUrl": "https://kolroster.com/privacy/",
+  "supportUrl": "https://kolroster.com/connect/",
+  "license": "MIT",
+  "keywords": [
+    "kol",
+    "key-opinion-leaders",
+    "medical-affairs",
+    "diabetes",
+    "obesity",
+    "clinical-trials",
+    "open-payments",
+    "pubmed"
+  ]
+}

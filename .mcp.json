@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kolroster": {
+      "type": "http",
+      "url": "https://kolroster.com/mcp"
+    }
+  }
+}

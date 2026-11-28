@@ -1,0 +1,15 @@
+{
+  "name": "kolroster",
+  "description": "The KOL Roster plugin: diabetes and cardiometabolic key opinion leaders in Claude.",
+  "owner": {
+    "name": "BigBalli",
+    "email": "g@bigballi.com"
+  },
+  "plugins": [
+    {
+      "name": "kolroster",
+      "source": "./",
+      "description": "Rank diabetes and cardiometabolic researchers and trial investigators by topic and region, and read their papers, trials and industry payments, through the KOL Roster MCP server."
+    }
+  ]
+}
