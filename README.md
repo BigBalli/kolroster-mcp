@@ -44,7 +44,7 @@ The server signs in with OAuth: you never paste a key.
 - **ChatGPT**: once KOL Roster is in ChatGPT's app directory, connect it there. Until then, developer mode can add a custom MCP server with the same address and OAuth sign-in.
 - **Other MCP clients**: add a Streamable HTTP server at `https://kolroster.com/mcp`; the client discovers the OAuth server from the 401 it gets on the first request.
 
-Signing in opens a KOL Roster page: enter your email, open the link it sends, and allow the connection. A new address gets a free account, which shows the top 10 of any ranking and 5 full profiles a month. Searches and profiles count toward the same daily limits as the website. Disconnect any time under Connected apps on your [account page](https://kolroster.com/app/account).
+Signing in opens a KOL Roster page: enter your email, open the link it sends, and allow the connection. A new address gets a free account, which shows the top 10 of any ranking and 5 profiles a month without trial roles, payments or co-authors; the Pro plan opens everything. Searches and profiles count toward the same daily limits as the website. Disconnect any time under Connected apps on your [account page](https://kolroster.com/app/account).
 
 Full instructions: [kolroster.com/connect](https://kolroster.com/connect/).
 

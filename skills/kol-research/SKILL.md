@@ -26,7 +26,7 @@ The `kolroster` MCP server gives read-only access to KOL Roster, a database of r
 - **Lead authorship**: `author_position` first or last marks a lead-author paper; `trials_led` counts principal investigator and study chair roles.
 - **Open Payments is US only** and covers the last three CMS program years. A payment is a disclosure that a company reported, not a sign of wrongdoing. Report totals by company and type as they are; do not characterise a person from them.
 - **Matching is done by software.** A profile can occasionally merge two people with the same name or miss some records. When a result looks odd (a city in one country, an institution in another), say it may be a matching error and give the `profile_url`.
-- **Previews**: on a free account a profile can come back with `access: preview`, without ranks, scores, trial roles or payments. Say that the full profile was not available on this account rather than guessing the missing parts.
+- **Free-account profiles**: `access` says how much of a profile the account sees. `full` is everything. `limited` keeps the papers, ranks and grants but lists trial roles, industry sponsors, co-authors, Open Payments and industry research only as counts under `withheld`; report those counts as they are ("12 trial roles, listed on the Pro plan") and never say a withheld section is empty. `preview`, once the month's profiles are used up, has no ranks, scores, trial roles or payments: say the full profile was not available on this account rather than guessing the missing parts.
 - **Limits**: a refusal that mentions a daily limit applies to the account on the website too, and resets at midnight UTC.
 
 ## Good answers look like this
