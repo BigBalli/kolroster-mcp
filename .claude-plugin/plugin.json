@@ -1,8 +1,8 @@
 {
   "name": "kolroster",
   "displayName": "KOL Roster",
-  "icon": "./assets/icon-512.png",
-  "version": "1.2.0",
+  "icon": "./.claude-plugin/icon.png",
+  "version": "1.2.1",
   "description": "Public research records for diabetes and cardiometabolic researchers in Claude: look up a researcher's papers, trial roles, grants and US Open Payments disclosures, and see who is publishing and running trials in a topic or region, through the KOL Roster MCP server, plus a skill on reading those records.",
   "author": {
     "name": "BigBalli Consulting LLC",

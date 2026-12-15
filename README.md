@@ -1,6 +1,6 @@
 # KOL Roster for Claude and other MCP clients
 
-![KOL Roster](assets/icon.svg)
+![KOL Roster](https://kolroster.com/assets/icons/icon-512.png)
 
 Ask an AI assistant about the public research record in a diabetes or cardiometabolic topic, in a country or a US state, and get answers from the records instead of guesswork: who is publishing as lead author, who runs the active trials, whose output is growing, and what industry payments are disclosed.
 
